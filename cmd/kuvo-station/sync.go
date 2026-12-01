@@ -242,7 +242,7 @@ func syncRun(args []string, stdout, stderr io.Writer) int {
 			return
 		}
 		if logErr := (cycleLog{path: *logPath, limit: logLimit}).record(time.Now(), r, err); logErr != nil {
-			fmt.Fprintln(stderr, "kuvo-station: the log was not written:", logErr)
+			fmt.Fprintln(stderr, "kuvo-station: the log could not be kept:", logErr)
 		}
 	}
 	if *every == 0 {
