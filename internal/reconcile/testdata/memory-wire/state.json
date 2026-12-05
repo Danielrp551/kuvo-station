@@ -1,0 +1,69 @@
+{
+ "format": 1,
+ "machine": "0123456789abcdef0123456789abcdef",
+ "epoch": 2,
+ "wrap": "YW4gZXBvY2gga2V5IHdyYXBwZWQgZm9yIHRoaXMgbWFjaGluZQ==",
+ "members": {
+  "0123456789abcdef0123456789abcdef": {
+   "machine": "0123456789abcdef0123456789abcdef",
+   "recipient": "age1pq1laptop",
+   "signing": "AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE="
+  },
+  "fedcba9876543210fedcba9876543210": {
+   "machine": "fedcba9876543210fedcba9876543210",
+   "recipient": "age1pq1pc",
+   "signing": "AgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgI="
+  }
+ },
+ "logs": {
+  "0123456789abcdef0123456789abcdef": {
+   "seq": 7,
+   "digest": "0300000000000000000000000000000000000000000000000000000000000000"
+  },
+  "fedcba9876543210fedcba9876543210": {
+   "seq": 5,
+   "digest": "0400000000000000000000000000000000000000000000000000000000000000"
+  }
+ },
+ "versions": [
+  {
+   "path": "-C--src/memory/MEMORY.md",
+   "content": "d90cf66db03737b1fd3daa0f891fb6d190091cc11cf1b5777a6e287a027c0543",
+   "blob": "blobs/0123456789abcdef0123456789abcdef/d90cf66db03737b1fd3daa0f891fb6d190091cc11cf1b5777a6e287a027c0543"
+  },
+  {
+   "path": "-C--src/memory/MEMORY.md",
+   "parents": [
+    "48a145766bde8465ac3f7b4e26f40169b3e6332ecd88beea634285aa63fa7867"
+   ],
+   "content": "a9b51562cfdb7c2a7d182f9f2b5dd773c0e547e783a876b8a04b21ec722955df",
+   "blob": "blobs/0123456789abcdef0123456789abcdef/a9b51562cfdb7c2a7d182f9f2b5dd773c0e547e783a876b8a04b21ec722955df"
+  },
+  {
+   "path": "-C--src/memory/MEMORY.md",
+   "parents": [
+    "48a145766bde8465ac3f7b4e26f40169b3e6332ecd88beea634285aa63fa7867"
+   ],
+   "content": "dbbfc6f2a2d06c146e5e8dddb6510189cdb463498ff70fe4a9cd01510d6467cb",
+   "blob": "blobs/0123456789abcdef0123456789abcdef/dbbfc6f2a2d06c146e5e8dddb6510189cdb463498ff70fe4a9cd01510d6467cb"
+  },
+  {
+   "path": "-C--src/memory/MEMORY.md",
+   "parents": [
+    "78a0fa6346a5380f4dea23626369d90eecefd220955b85d88166b6b52761a1fc",
+    "a42a3d1cf4049b13780256338b9fd993f086fc64d5c909825ca089422e43596e"
+   ],
+   "content": "50ecbdef2d0b0041bd6ea7b50780686a4c4373b6e6b852256d322bf0a100d40e",
+   "blob": "blobs/0123456789abcdef0123456789abcdef/50ecbdef2d0b0041bd6ea7b50780686a4c4373b6e6b852256d322bf0a100d40e"
+  },
+  {
+   "path": "-C--src/memory/MEMORY.md",
+   "parents": [
+    "e4ae1bc85f7ec5b7e9ea6632fd64e9d6f69ea4d5049f1780f46d3ae0d1bf6ebe"
+   ]
+  }
+ ],
+ "local": {
+  "-C--src/memory/MEMORY.md": "2151d61c2f90c176f30a4e265d9de0c636789c9ec243596a2080b7658e8afb31"
+ }
+}
