@@ -369,6 +369,7 @@ func syncLeave(args []string, stdout, stderr io.Writer) int {
 	fmt.Fprintf(stdout, "This machine left the remote %s: it reads and writes nothing more there.\n", name)
 	fmt.Fprintf(stdout, "The remote's record and this machine's state for it are kept in %s.\n", kept)
 	fmt.Fprint(stdout, takenAway(removed, taken))
+	fmt.Fprint(stdout, alsoIn(st.Workspace(), "workspace", "kuvo-station workspace leave", taken))
 	fmt.Fprint(stdout, "\nStart a new remote here:\n  kuvo-station init --remote <new remote>\nor join one another machine started:\n  kuvo-station request --remote <that remote>\n")
 	switch {
 	case len(taken) > 0:
